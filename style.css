@@ -22,4 +22,14 @@ nav {
   flex-wrap: wrap;
   align-items: center;
   padding: 10px;
+  gap: 10px;
+  border-bottom: 2px solid #ddd;
+}
+.logo {
+  font-size: 1.4rem;
+  font-weight: bold;
+}
+.amazed {
+  color: #ccc;
+  outline: auto;
 }
