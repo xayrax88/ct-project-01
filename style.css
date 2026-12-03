@@ -82,7 +82,10 @@ a {
   height: 20px;
   width: 20px;
 }
-
+.hero-banner {
+  height: 200px;
+  width: 100%;
+}
 /* Tablet and up */
 /* @media (min-width: 768px) {
 
