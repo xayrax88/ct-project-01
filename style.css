@@ -9,14 +9,7 @@ body {
   color: #222;
 }
 
-.promo-bar {
-  background-color: black;
-  color: #fff;
-  text-align: center;
-  padding: 8px;
-  font-size: 0.875rem;
-}
-
+/* Base: mobile */
 nav {
   display: flex;
   flex-wrap: wrap;
@@ -25,6 +18,27 @@ nav {
   gap: 10px;
   border-bottom: 2px solid #ddd;
 }
+
+a {
+  text-decoration: none;
+  color: #222;
+}
+.promo-bar {
+  background-color: #ddd;
+  color: black;
+  text-align: center;
+  padding: 8px;
+  font-size: 0.975rem;
+  font-weight: bold;
+  max-width: 100%;
+}
+
+.logo-box {
+  display: flex;
+  width: 100%;
+  justify-content: center;
+}
+
 .logo {
   font-size: 1.4rem;
   font-weight: bold;
@@ -33,3 +47,48 @@ nav {
   color: #ccc;
   outline: auto;
 }
+
+.nav-links {
+  display: flex;
+  width: 100%;
+  padding: 0.5rem;
+  justify-content: center;
+  color: black;
+}
+.ml-05 {
+  margin-left: 0.5rem;
+}
+
+.mb-05 {
+  margin-bottom: 0.5rem;
+}
+
+.search-bar-container {
+  display: flex;
+  width: 100%;
+  justify-content: center;
+}
+.search-bar-element {
+  height: 1.5rem;
+}
+
+.nav-icons-container {
+  display: flex;
+  width: 100%;
+  justify-content: center;
+}
+
+.icon {
+  height: 20px;
+  width: 20px;
+}
+
+/* Tablet and up */
+/* @media (min-width: 768px) {
+
+  } */
+
+/* Desktop and up */
+/* @media (min-width: 1024px) {
+
+  } */
